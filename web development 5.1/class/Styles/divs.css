@@ -1,0 +1,14 @@
+body{
+}
+.container{
+    display: flex;
+}
+.smallBox{
+    flex-grow: 1;
+    border: 2px solid black;
+    margin: 10px;
+}
+
+.iBox{
+    display: flex;
+}

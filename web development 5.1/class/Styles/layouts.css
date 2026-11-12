@@ -75,4 +75,67 @@ main section p,
 main section h2{
     padding:20px 50px 0px
 }
+
+.mainDiv{
+    display:flex
+}
+
+.maindiv main{
+    flex:5;
+}
+
+.maindiv aside{
+    flex:1;
+    background-color: #ccbbaa;
+    padding: 20px 50px;
+}
+
+.maindiv aside ul{
+    list-style: none;
+}
+
+.mainDiv aside ul li{
+    margin-top: 10px;
+}
+
+.maindiv aside ul li a{
+    text-decoration: none;
+    color:#10556e;
+}
+
 /* END MAIN STYLES */
+
+
+/* FOOTER STYLES */
+footer{
+    display: flex;
+    background-color: #10556e;
+    padding: 0 10%;
+}
+
+footer ul{
+    list-style: none;
+}
+
+footer ul li{
+    margin-top:20px;
+}
+
+footer ul li a{
+    color:#ccbbaa;
+    text-decoration: none;
+}
+
+footer ul li a:hover{
+color:rgb(15, 220, 227)
+}
+
+footer div{
+    flex:1;
+}
+
+footer .mapdiv{
+    padding:20px;
+    
+}
+/* END FOOTER STYLES */
